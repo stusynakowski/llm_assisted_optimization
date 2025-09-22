@@ -1,0 +1,42 @@
+# --- Python build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+wheels/
+
+# --- Virtual environments (never commit these)
+.venv/
+venv/
+env/
+ENV/
+.python_env/
+.mypy_cache/
+.pytype/
+.tox/
+.pytest_cache/
+.ruff_cache/
+
+# --- Conda/mamba odds & ends (if you ever create envs in-project)
+.conda/
+.conda_env/
+mamba_env/
+conda-meta/
+
+# --- Jupyter
+.ipynb_checkpoints/
+
+# --- Logs & caches
+*.log
+.cache/
+.dmypy.json
+coverage.xml
+.coverage
+.coverage.*
+
+# --- Editors/OS (optional)
+.DS_Store
+.idea/
+.vscode/
